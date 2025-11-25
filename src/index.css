@@ -1,0 +1,106 @@
+ body {
+  margin: 0;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+} 
+
+
+/* navbar */
+
+.nav-link{
+  margin-left: 40px;
+}
+
+.bottom-footer ul{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  
+}
+
+.bottom-footer li{
+  margin: 5px 20px;
+  margin-bottom: 15px;
+
+}
+
+.bottom-footer a{
+  text-decoration: none;
+  color: #6c757d;
+  white-space: nowrap;
+  font-size: 0.8rem;
+}
+
+.bottom-footer a:hover{
+  color: blue;
+} 
+
+ /* social links */
+  .social-link i{
+  margin-right: 25px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  color:#6c757d ;
+ } 
+
+
+ /* support page */
+  #supportHero{
+  background-color:rgb(56,126, 209);
+  color: white;
+ } 
+
+#supportHero a{
+   color: white;
+ }
+
+ #supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+ }
+
+ #supportHero input{
+   padding: 20px 50px;
+   width: 100%;
+   font-size: 20px;
+   border-radius: 10px;
+   border: none;
+ }
+  #supportHero input:focus{
+    outline: none;
+  }
+ .supportSearchWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 140px;
+  width: 90%;
+ }
+
+ .company_section a, .support_section a, .account_section a{
+  text-decoration: none;
+  color:#777;
+  font-size: 15px;
+
+ }
+  .company_section a:hover, .support_section a:hover, .account_section a:hover{
+
+  color: blue;
+  opacity: 0.5;
+
+ }
+
+
